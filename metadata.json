@@ -1,0 +1,6 @@
+{
+  "name": "IDI-CSR Intelligence",
+  "description": "Interactive Corporate Social Responsibility (CSR) analytics dashboard for exploring expenditure across India.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
